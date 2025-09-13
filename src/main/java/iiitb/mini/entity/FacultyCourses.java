@@ -20,9 +20,9 @@ public class FacultyCourses {
     private Long id;
 
     @Column(name = "faculty") //foreign key
-    private String faculty;
+    private Long faculty;
 
     @Column(name = "course_id") //foreign key
-    private String courseId;
+    private Long courseId;
 
 }
