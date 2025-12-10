@@ -24,7 +24,7 @@ This is a React application that allows users to manage their profile details, c
 
 ## API Endpoints
 
-The app interacts with the following API endpoints:
+The app interacts with the following API endpoints:-
 
 - **GET /details**: Fetches the user's profile details.
 - **GET /image**: Fetches the user's profile image.
